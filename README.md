@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Snekithaa SG! 👋
 
-<!--
-**snekithaasg/snekithaasg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Student | Aspiring Developer 💻
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 I'm an Information Technology student passionate about technology and software development.
+
+- 🌱 Currently learning C++, Java and Python.
+- 💻 Exploring programming and development.
+- 🚀 Interested in building real-world projects.
+- 🤝 Open to collaboration and learning opportunities.
+
+### 🛠️ Technologies I'm Learning
+- C++
+- Java
+- Python
+- Git & GitHub
+
+### 🎯 My Goal
+To keep learning, build meaningful projects, and grow as a developer.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/snekithaasg
+
+⭐ Thanks for visiting my profile!
