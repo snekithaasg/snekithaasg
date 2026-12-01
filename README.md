@@ -37,5 +37,6 @@ To keep learning, build meaningful projects, and grow as a developer.
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/snekithaasg
+- LinkedIn:https://www.linkedin.com/in/snekithaa-sg-961341330?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ⭐ Thanks for visiting my profile!
